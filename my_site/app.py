@@ -27,5 +27,4 @@ if st.button("Узнать результат", type="primary"):
             unsafe_allow_html=True
         )
         
-        st.image("result.png", use_container_width=True)
         st.image("my_site/result.png", use_container_width=True)
