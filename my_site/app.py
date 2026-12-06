@@ -28,3 +28,4 @@ if st.button("Узнать результат", type="primary"):
         )
         
         st.image("result.png", use_container_width=True)
+        st.image("my_site/result.png", use_container_width=True)
